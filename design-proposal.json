@@ -1,0 +1,13 @@
+{
+  "site": "inneryogatraining",
+  "industry": "yoga-school",
+  "style": { "primary": "#13 Contemporary Editorial", "supporting": [], "layout": ["#28 Bento Editorial"], "interaction": ["#59 Kinetic Typography"] },
+  "fonts": ["Lato"],
+  "palette": ["#2f3d33", "#bc7a52", "#f4efe5"],
+  "hero": "full-bleed jungle practice video with oversized line-reveal headline anchored bottom-left and a cream course rail of three trainings along the bottom edge",
+  "sections": ["video hero with course rail", "4px bento welcome mosaic", "forest split quote with journey photo", "why-choose photo with 2x2 pillar grid", "three training photo columns", "full-bleed transformation band", "faq accordion beside photo", "contact close"],
+  "motifs": ["4px hairline mosaic gutters", "terracotta hairline focus underline"],
+  "components": ["CourseRail", "BentoMosaic", "LineReveal", "CourseSwitcher", "DateGrid", "Accordion", "RoomSwitcher"],
+  "header": "non-sticky cream bar, logo left, menu with trainings dropdown, apply button right",
+  "footer": "compact forest band, recoloured logo, three link groups, contact line"
+}
